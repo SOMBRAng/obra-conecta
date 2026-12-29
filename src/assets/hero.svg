@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e9f0f5"/><stop offset="1" stop-color="#bacbd8"/></linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f59a50"/><stop offset="1" stop-color="#d96c2f"/></linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#sky)"/>
+  <rect y="390" width="900" height="210" fill="#c9b999"/>
+  <rect x="0" y="350" width="900" height="250" fill="#d9d2c4"/>
+  <g opacity=".45" stroke="#aebbc5" stroke-width="4">
+    <path d="M0 430h900M0 485h900M0 540h900"/>
+  </g>
+  <rect x="70" y="100" width="250" height="260" fill="#f7f8f8" stroke="#879aa8" stroke-width="8"/>
+  <rect x="105" y="145" width="180" height="170" fill="#91aabd"/>
+  <rect x="195" y="145" width="8" height="170" fill="#f7f8f8"/>
+  <rect x="105" y="225" width="180" height="8" fill="#f7f8f8"/>
+  <path d="M510 180h180v210H510z" fill="#edf1f2" stroke="#879aa8" stroke-width="8"/>
+  <path d="M530 200h140v190H530z" fill="#9ab1c1"/>
+  <g transform="translate(310 70)">
+    <ellipse cx="210" cy="85" rx="82" ry="70" fill="#d9a16f"/>
+    <path d="M122 95c5-94 180-94 176 0z" fill="#f2b63d"/>
+    <rect x="140" y="77" width="140" height="28" rx="14" fill="#f2b63d"/>
+    <path d="M168 95h84" stroke="#d49025" stroke-width="8"/>
+    <path d="M142 150c-45 38-60 116-58 210h250c0-94-23-178-76-210z" fill="url(#shirt)"/>
+    <rect x="154" y="132" width="112" height="48" rx="18" fill="#d9a16f"/>
+    <path d="M88 258l-60 120" stroke="#d9a16f" stroke-width="30" stroke-linecap="round"/>
+    <path d="M332 258l72 110" stroke="#d9a16f" stroke-width="30" stroke-linecap="round"/>
+    <rect x="84" y="350" width="250" height="32" rx="12" fill="#405568"/>
+    <rect x="145" y="382" width="62" height="145" fill="#405568"/>
+    <rect x="224" y="382" width="62" height="145" fill="#405568"/>
+  </g>
+  <g transform="translate(690 420)">
+    <rect x="0" y="0" width="120" height="75" rx="8" fill="#f0ede5"/>
+    <rect x="25" y="-60" width="70" height="60" fill="#a96f48"/>
+  </g>
+</svg>
